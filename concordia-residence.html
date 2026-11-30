@@ -77,43 +77,28 @@
       <!-- Hero Image -->
       <figure class="hero-media">
         <picture>
-          <!-- WebP sources for desktop -->
+          <!-- WebP sources -->
           <source
             type="image/webp"
-            media="(min-width:1280px)"
             srcset="
+              images/mobile/Concordia-1.webp   640w,
               images/desktop/Concordia-1.webp 1920w,
               images/retina/Concordia-1.webp  3840w
             "
-          />
-          <!-- WebP sources for mobile -->
-          <source
-            type="image/webp"
-            media="(max-width:1279px)"
-            srcset="images/mobile/Concordia-1.webp 640w"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- JPEG fallbacks for desktop -->
-          <source
-            type="image/jpeg"
-            media="(min-width:1280px)"
+          <!-- JPEG fallback & responsive srcset -->
+          <img
+            src="images/desktop/Concordia-1.jpeg"
+            alt="#"
+            class="absolute inset-0 w-full h-full object-cover object-[50%_49%] xl:object-[50%_49%]"
             srcset="
+              images/mobile/Concordia-1.jpeg   640w,
               images/desktop/Concordia-1.jpeg 1920w,
               images/retina/Concordia-1.jpeg  3840w
             "
-          />
-          <!-- JPEG fallbacks for mobile -->
-          <source
-            type="image/jpeg"
-            media="(max-width:1279px)"
-            srcset="images/mobile/Concordia-1.jpeg 640w"
-          />
-
-          <!-- Fallback image -->
-          <img
-            src="images/mobile/Concordia-1.jpeg"
-            alt="#"
-            class="absolute inset-0 w-full h-full object-cover object-[50%_49%] xl:object-[50%_49%]"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
       </figure>
@@ -137,8 +122,8 @@
           visual clarity. A stainless steel cable trellis supports Star Jasmine
           along the garage, adding vertical greenery and seasonal fragrance.
           Dappled light and the sound of rustling leaves from a new grove of
-          aspens creates a calming hammock space, while a timber-and-gravel fi
-          repit terrace offers a welcoming gathering area for family and
+          aspens creates a calming hammock space, while a timber-and-gravel
+          firepit terrace offers a welcoming gathering area for family and
           friends.
         </div>
         <div class="project-specs">
@@ -153,197 +138,172 @@
       <div class="project-images">
         <!-- Image 2 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
             type="image/webp"
             srcset="
-              images/desktop/Concordia-2.webp 1x,
-              images/retina/Concordia-2.webp  2x
+              images/mobile/Concordia-2.webp   640w,
+              images/desktop/Concordia-2.webp 1920w,
+              images/retina/Concordia-2.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            type="image/webp"
-            srcset="
-              images/mobile/Concordia-2.webp 1x,
-              images/mobile/Concordia-2.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/Concordia-2.jpeg"
             alt="#"
             loading="lazy"
             class="scale-[1.07]"
             srcset="
-              images/desktop/Concordia-2.jpeg 1x,
-              images/retina/Concordia-2.jpeg  2x
+              images/mobile/Concordia-2.jpeg   640w,
+              images/desktop/Concordia-2.jpeg 1920w,
+              images/retina/Concordia-2.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 3 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
             type="image/webp"
             srcset="
-              images/desktop/Concordia-3.webp 1x,
-              images/retina/Concordia-3.webp  2x
+              images/mobile/Concordia-3.webp   640w,
+              images/desktop/Concordia-3.webp 1920w,
+              images/retina/Concordia-3.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            type="image/webp"
-            srcset="
-              images/mobile/Concordia-3.webp 1x,
-              images/mobile/Concordia-3.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/Concordia-3.jpeg"
             alt="#"
-            class="scale-105 translate-y-4"
             loading="lazy"
+            class="scale-105 translate-y-4"
             srcset="
-              images/desktop/Concordia-3.jpeg 1x,
-              images/retina/Concordia-3.jpeg  2x
+              images/mobile/Concordia-3.jpeg   640w,
+              images/desktop/Concordia-3.jpeg 1920w,
+              images/retina/Concordia-3.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 4 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
             type="image/webp"
             srcset="
-              images/desktop/Concordia-4.webp 1x,
-              images/retina/Concordia-4.webp  2x
+              images/mobile/Concordia-4.webp   640w,
+              images/desktop/Concordia-4.webp 1920w,
+              images/retina/Concordia-4.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            type="image/webp"
-            srcset="
-              images/mobile/Concordia-4.webp 1x,
-              images/mobile/Concordia-4.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/Concordia-4.jpeg"
             alt="#"
-            class="object-bottom"
             loading="lazy"
+            class="object-bottom"
             srcset="
-              images/desktop/Concordia-4.jpeg 1x,
-              images/retina/Concordia-4.jpeg  2x
+              images/mobile/Concordia-4.jpeg   640w,
+              images/desktop/Concordia-4.jpeg 1920w,
+              images/retina/Concordia-4.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 5 -->
         <div class="relative">
           <picture>
+            <!-- WebP sources -->
             <source
-              media="(min-width:641px)"
               type="image/webp"
               srcset="
-                images/desktop/Concordia-5.webp 1x,
-                images/retina/Concordia-5.webp  2x
+                images/mobile/Concordia-5.webp   640w,
+                images/desktop/Concordia-5.webp 1920w,
+                images/retina/Concordia-5.webp  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <source
-              media="(max-width:640px)"
-              type="image/webp"
-              srcset="
-                images/mobile/Concordia-5.webp 1x,
-                images/mobile/Concordia-5.webp 2x
-              "
-            />
-
+            <!-- JPEG fallback & responsive srcset -->
             <img
               src="images/desktop/Concordia-5.jpeg"
               alt="#"
-              class="object-[50%_40%]"
               loading="lazy"
+              class="object-[50%_40%]"
               srcset="
-                images/desktop/Concordia-5.jpeg 1x,
-                images/retina/Concordia-5.jpeg  2x
+                images/mobile/Concordia-5.jpeg   640w,
+                images/desktop/Concordia-5.jpeg 1920w,
+                images/retina/Concordia-5.jpeg  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
         </div>
 
         <!-- Image 6 -->
-
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
             type="image/webp"
             srcset="
-              images/desktop/Concordia-6.webp 1x,
-              images/retina/Concordia-6.webp  2x
+              images/mobile/Concordia-6.webp   640w,
+              images/desktop/Concordia-6.webp 1920w,
+              images/retina/Concordia-6.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            type="image/webp"
-            srcset="
-              images/mobile/Concordia-6.webp 1x,
-              images/mobile/Concordia-6.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/Concordia-6.jpeg"
             alt="#"
             loading="lazy"
             class="scale-[1.03] object-[50%_80%] translate-x-5"
             srcset="
-              images/desktop/Concordia-6.jpeg 1x,
-              images/retina/Concordia-6.jpeg  2x
+              images/mobile/Concordia-6.jpeg   640w,
+              images/desktop/Concordia-6.jpeg 1920w,
+              images/retina/Concordia-6.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 7 -->
         <div class="relative">
           <picture>
+            <!-- WebP sources -->
             <source
-              media="(min-width:641px)"
               type="image/webp"
               srcset="
-                images/desktop/Concordia-Existing.webp 1x,
-                images/retina/Concordia-Existing.webp  2x
+                images/mobile/Concordia-Existing.webp   640w,
+                images/desktop/Concordia-Existing.webp 1920w,
+                images/retina/Concordia-Existing.webp  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <source
-              media="(max-width:640px)"
-              type="image/webp"
-              srcset="
-                images/mobile/Concordia-Existing.webp 1x,
-                images/mobile/Concordia-Existing.webp 2x
-              "
-            />
-
+            <!-- JPEG fallback & responsive srcset -->
             <img
               src="images/desktop/Concordia-Existing.jpeg"
               alt="#"
-              class="object-[50%_25%]"
               loading="lazy"
+              class="object-[50%_25%]"
               srcset="
-                images/desktop/Concordia-Existing.jpeg 1x,
-                images/retina/Concordia-Existing.jpeg  2x
+                images/mobile/Concordia-Existing.jpeg   640w,
+                images/desktop/Concordia-Existing.jpeg 1920w,
+                images/retina/Concordia-Existing.jpeg  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
           <span class="absolute left-3 z-20 project-title text-white"

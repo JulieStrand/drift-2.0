@@ -77,43 +77,28 @@
       <!-- Hero Image -->
       <figure class="hero-media">
         <picture>
-          <!-- WebP sources for desktop -->
+          <!-- WebP sources -->
           <source
             type="image/webp"
-            media="(min-width:1280px)"
             srcset="
+              images/mobile/26005-Front-TEMP.webp   640w,
               images/desktop/26005-Front-TEMP.webp 1920w,
               images/retina/26005-Front-TEMP.webp  3840w
             "
-          />
-          <!-- WebP sources for mobile -->
-          <source
-            type="image/webp"
-            media="(max-width:1279px)"
-            srcset="images/mobile/26005-Front-TEMP.webp 640w"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- JPEG fallbacks for desktop -->
-          <source
-            type="image/jpeg"
-            media="(min-width:1280px)"
+          <!-- JPEG fallback & responsive srcset -->
+          <img
+            src="images/desktop/26005-Front-TEMP.jpeg"
+            alt="#"
+            class="w-full h-full object-cover scale-[1.12] object-top translate-y-10 translate-x-1"
             srcset="
+              images/mobile/26005-Front-TEMP.jpeg   640w,
               images/desktop/26005-Front-TEMP.jpeg 1920w,
               images/retina/26005-Front-TEMP.jpeg  3840w
             "
-          />
-          <!-- JPEG fallbacks for mobile -->
-          <source
-            type="image/jpeg"
-            media="(max-width:1279px)"
-            srcset="images/mobile/26005-Front-TEMP.jpeg 640w"
-          />
-
-          <!-- Fallback image -->
-          <img
-            src="images/mobile/26005-Front-TEMP.jpeg"
-            alt="#"
-            class="w-full h-full object-cover scale-[1.12] object-top translate-y-10 translate-x-1"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
       </figure>
@@ -124,7 +109,7 @@
           <h1 class="project-title">Bryant Woods Residence</h1>
         </div>
         <div class="project-text">
-          Mature Oregon white oaks, towering Douglas-fi rs, and massive glacial
+          Mature Oregon white oaks, towering Douglas-firs, and massive glacial
           erratics give this otherwise sparsely landscaped property its
           distinctive character. Inspired by the owners&apos; affinity for
           intimate, richly planted gardens, the design introduces interconnected
@@ -139,7 +124,7 @@
           The backyard is devoted largely to cultivation and habitat. Curved
           wood planters anchor a generous edible garden full of vegetables,
           herbs, berries, and fruit trees, while an extensive pollinator garden
-          bolsters this productive landscape. Douglas-fi r forest understory and
+          bolsters this productive landscape. Douglas-fir forest understory and
           Oregon white oak shrubland plantings build upon the property&apos;s
           mature woodland character, bringing greater richness and biodiversity
           to the site.
@@ -157,95 +142,86 @@
       <div class="project-images">
         <!-- Image 2 -->
         <picture>
-          <!-- desktop crop: 1× for regular DPR, 2× for Retina -->
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/26005-Garden-TEMP.webp 1x,
-              images/retina/26005-Garden-TEMP.webp  2x
+              images/mobile/26005-Garden-TEMP.webp   640w,
+              images/desktop/26005-Garden-TEMP.webp 1920w,
+              images/retina/26005-Garden-TEMP.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- mobile crop: same density swap -->
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/26005-Garden-TEMP.webp 1x,
-              images/mobile/26005-Garden-TEMP.webp 2x
-            "
-          />
-
-          <!-- ultimate fallback -->
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/26005-Garden-TEMP.jpeg"
             alt="#"
             loading="lazy"
             class="object-[50%_73%]"
             srcset="
-              images/desktop/26005-Garden-TEMP.jpeg 1x,
-              images/retina/26005-Garden-TEMP.jpeg  2x
+              images/mobile/26005-Garden-TEMP.jpeg   640w,
+              images/desktop/26005-Garden-TEMP.jpeg 1920w,
+              images/retina/26005-Garden-TEMP.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 3 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/26005-Concept-Plan.webp 1x,
-              images/retina/26005-Concept-Plan.webp  2x
+              images/mobile/26005-Concept-Plan.webp   640w,
+              images/desktop/26005-Concept-Plan.webp 1920w,
+              images/retina/26005-Concept-Plan.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/26005-Concept-Plan.webp 1x,
-              images/mobile/26005-Concept-Plan.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/26005-Concept-Plan.jpeg"
             alt="#"
             loading="lazy"
             class="scale-[1.19] translate-y-2 -translate-x-2"
             srcset="
-              images/desktop/26005-Concept-Plan.jpeg 1x,
-              images/retina/26005-Concept-Plan.jpeg  2x
+              images/mobile/26005-Concept-Plan.jpeg   640w,
+              images/desktop/26005-Concept-Plan.jpeg 1920w,
+              images/retina/26005-Concept-Plan.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 4 -->
         <div class="relative">
           <picture>
+            <!-- WebP sources -->
             <source
-              media="(min-width:641px)"
+              type="image/webp"
               srcset="
-                images/desktop/26005-Existing.webp 1x,
-                images/retina/26005-Existing.webp  2x
+                images/mobile/26005-Existing.webp   640w,
+                images/desktop/26005-Existing.webp 1920w,
+                images/retina/26005-Existing.webp  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <source
-              media="(max-width:640px)"
-              srcset="
-                images/mobile/26005-Existing.webp 1x,
-                images/mobile/26005-Existing.webp 2x
-              "
-            />
-
+            <!-- JPEG fallback & responsive srcset -->
             <img
               src="images/desktop/26005-Existing.jpeg"
               alt="#"
               loading="lazy"
               class="scale-110 object-[50%_62%] -translate-x-5"
               srcset="
-                images/desktop/26005-Existing.jpeg 1x,
-                images/retina/26005-Existing.jpeg  2x
+                images/mobile/26005-Existing.jpeg   640w,
+                images/desktop/26005-Existing.jpeg 1920w,
+                images/retina/26005-Existing.jpeg  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
           <span class="absolute left-3 z-20 project-title text-white"

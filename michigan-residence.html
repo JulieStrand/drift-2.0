@@ -80,40 +80,25 @@
           <!-- WebP sources for desktop -->
           <source
             type="image/webp"
-            media="(min-width:1280px)"
             srcset="
+              images/mobile/MI-Residence1.webp   640w,
               images/desktop/MI-Residence1.webp 1920w,
               images/retina/MI-Residence1.webp  3840w
             "
-          />
-          <!-- WebP sources for mobile -->
-          <source
-            type="image/webp"
-            media="(max-width:1279px)"
-            srcset="images/mobile/MI-Residence1.webp 640w"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- JPEG fallbacks for desktop -->
-          <source
-            type="image/jpeg"
-            media="(min-width:1280px)"
+          <!-- JPEG fallback & responsive srcset -->
+          <img
+            src="images/desktop/MI-Residence1.jpeg"
+            alt="#"
+            class="absolute inset-0 w-full h-full object-cover object-[50%_49%] xl:object-[50%_49%]"
             srcset="
+              images/mobile/MI-Residence1.jpeg   640w,
               images/desktop/MI-Residence1.jpeg 1920w,
               images/retina/MI-Residence1.jpeg  3840w
             "
-          />
-          <!-- JPEG fallbacks for mobile -->
-          <source
-            type="image/jpeg"
-            media="(max-width:1279px)"
-            srcset="images/mobile/MI-Residence1.jpeg 640w"
-          />
-
-          <!-- Fallback image -->
-          <img
-            src="images/mobile/MI-Residence1.jpeg"
-            alt="Michigan Residence landscape detail with fire pit and chairs"
-            class="absolute inset-0 w-full h-full object-cover object-[50%_49%] xl:object-[50%_49%]"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
       </figure>
@@ -151,181 +136,166 @@
       <div class="project-images">
         <!-- Image 2 -->
         <picture>
-          <!-- desktop crop: 1× for regular DPR, 2× for Retina -->
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/MI-Residence5.webp 1x,
-              images/retina/MI-Residence5.webp  2x
+              images/mobile/MI-Residence5.webp   640w,
+              images/desktop/MI-Residence5.webp 1920w,
+              images/retina/MI-Residence5.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- mobile crop: same density swap -->
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/MI-Residence5.webp 1x,
-              images/mobile/MI-Residence5.webp 2x
-            "
-          />
-
-          <!-- ultimate fallback -->
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/MI-Residence5.jpeg"
-            alt="Detail of front door and plantings at Michigan residence"
+            alt="#"
             loading="lazy"
             srcset="
-              images/desktop/MI-Residence5.jpeg 1x,
-              images/retina/MI-Residence5.jpeg  2x
+              images/mobile/MI-Residence5.jpeg   640w,
+              images/desktop/MI-Residence5.jpeg 1920w,
+              images/retina/MI-Residence5.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 3 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/MI-Residence3.webp 1x,
-              images/retina/MI-Residence3.webp  2x
+              images/mobile/MI-Residence3.webp   640w,
+              images/desktop/MI-Residence3.webp 1920w,
+              images/retina/MI-Residence3.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/MI-Residence3.webp 1x,
-              images/mobile/MI-Residence3.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/MI-Residence3.jpeg"
-            alt="Detail of courtyard and plantings at Michigan residence"
+            alt="#"
             loading="lazy"
             srcset="
-              images/desktop/MI-Residence3.jpeg 1x,
-              images/retina/MI-Residence3.jpeg  2x
+              images/mobile/MI-Residence3.jpeg   640w,
+              images/desktop/MI-Residence3.jpeg 1920w,
+              images/retina/MI-Residence3.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 4 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/MI-Residence2.webp 1x,
-              images/retina/MI-Residence2.webp  2x
+              images/mobile/MI-Residence2.webp   640w,
+              images/desktop/MI-Residence2.webp 1920w,
+              images/retina/MI-Residence2.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/MI-Residence2.webp 1x,
-              images/mobile/MI-Residence2.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/MI-Residence2.jpeg"
             alt="Door and fountain detail at Michigan residence"
-            class="!scale-x-[1.2] !-translate-x-[5%]"
             loading="lazy"
+            class="!scale-x-[1.2] !-translate-x-[5%]"
             srcset="
-              images/desktop/MI-Residence2.jpeg 1x,
-              images/retina/MI-Residence2.jpeg  2x
+              images/mobile/MI-Residence2.jpeg   640w,
+              images/desktop/MI-Residence2.jpeg 1920w,
+              images/retina/MI-Residence2.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 5 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/MI-Residence4.webp 1x,
-              images/retina/MI-Residence4.webp  2x
+              images/mobile/MI-Residence4.webp   640w,
+              images/desktop/MI-Residence4.webp 1920w,
+              images/retina/MI-Residence4.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/MI-Residence4.webp 1x,
-              images/mobile/MI-Residence4.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/MI-Residence4.jpeg"
-            alt="Courtyard and fountain detail at Michigan residence"
+            alt="#"
             loading="lazy"
             srcset="
-              images/desktop/MI-Residence4.jpeg 1x,
-              images/retina/MI-Residence4.jpeg  2x
+              images/mobile/MI-Residence4.jpeg   640w,
+              images/desktop/MI-Residence4.jpeg 1920w,
+              images/retina/MI-Residence4.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 6 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/MI-Residence-6.webp 1x,
-              images/retina/MI-Residence-6.webp  2x
+              images/mobile/MI-Residence-6.webp   640w,
+              images/desktop/MI-Residence-6.webp 1920w,
+              images/retina/MI-Residence-6.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/MI-Residence-6.webp 1x,
-              images/mobile/MI-Residence-6.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/MI-Residence-6.jpeg"
             alt="Child exiting front gate to the driveway"
             loading="lazy"
             class="scale-[1.03]"
             srcset="
-              images/desktop/MI-Residence-6.jpeg 1x,
-              images/retina/MI-Residence-6.jpeg  2x
+              images/mobile/MI-Residence-6.jpeg   640w,
+              images/desktop/MI-Residence-6.jpeg 1920w,
+              images/retina/MI-Residence-6.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 7 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/MI-Site-Plan.webp 1x,
-              images/retina/MI-Site-Plan.webp  2x
+              images/mobile/MI-Site-Plan.webp   640w,
+              images/desktop/MI-Site-Plan.webp 1920w,
+              images/retina/MI-Site-Plan.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/MI-Site-Plan.webp 1x,
-              images/mobile/MI-Site-Plan.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/MI-Site-Plan.jpeg"
             alt="aerial view of the Michigan residence site plan"
             loading="lazy"
             class="scale-[1.01] object-[50%_30%]"
             srcset="
-              images/desktop/MI-Site-Plan.jpeg 1x,
-              images/retina/MI-Site-Plan.jpeg  2x
+              images/mobile/MI-Site-Plan.jpeg   640w,
+              images/desktop/MI-Site-Plan.jpeg 1920w,
+              images/retina/MI-Site-Plan.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
       </div>

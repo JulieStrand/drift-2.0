@@ -77,43 +77,28 @@
       <!-- Hero Image -->
       <figure class="hero-media">
         <picture>
-          <!-- WebP sources for desktop -->
+          <!-- WebP sources -->
           <source
             type="image/webp"
-            media="(min-width:1280px)"
             srcset="
+              images/mobile/25002-Patio.webp   640w,
               images/desktop/25002-Patio.webp 1920w,
               images/retina/25002-Patio.webp  3840w
             "
-          />
-          <!-- WebP sources for mobile -->
-          <source
-            type="image/webp"
-            media="(max-width:1279px)"
-            srcset="images/mobile/25002-Patio.webp 640w"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- JPEG fallbacks for desktop -->
-          <source
-            type="image/jpeg"
-            media="(min-width:1280px)"
+          <!-- JPEG fallback & responsive srcset -->
+          <img
+            src="images/desktop/25002-Patio.jpeg"
+            alt="#"
+            class="absolute inset-0 w-full h-full scale-[1.08] object-cover object-top translate-x-7"
             srcset="
+              images/mobile/25002-Patio.jpeg   640w,
               images/desktop/25002-Patio.jpeg 1920w,
               images/retina/25002-Patio.jpeg  3840w
             "
-          />
-          <!-- JPEG fallbacks for mobile -->
-          <source
-            type="image/jpeg"
-            media="(max-width:1279px)"
-            srcset="images/mobile/25002-Patio.jpeg 640w"
-          />
-
-          <!-- Fallback image -->
-          <img
-            src="images/mobile/25002-Patio.jpeg"
-            alt="#"
-            class="absolute inset-0 w-full h-full scale-[1.08] object-cover object-top translate-x-7"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
       </figure>
@@ -126,26 +111,26 @@
         <div class="project-text">
           Located along Johnson Creek, the Clackamas County Stabilization Center
           provides short-term care and transitional housing for adults
-          experiencing mental health crises and other signifi cant life
-          challenges. The landscape design extends the facility’s supportive
-          environment outdoors, creating a safe, welcoming space for rest, refl
-          ection, and quiet social interaction within a lush, restorative
-          setting.
+          experiencing mental health crises and other significant life
+          challenges. The landscape design extends the facility&apos;s
+          supportive environment outdoors, creating a safe, welcoming space for
+          rest, reflection, and quiet social interaction within a lush,
+          restorative setting.
         </div>
         <div class="project-text">
-          Two garden patios feature permeable paving and offer fl exible spaces
+          Two garden patios feature permeable paving and offer flexible spaces
           for conversation, card games, or simply spending time outside.
           Sweeping bands of riparian-inspired planting soften the paved areas,
           drawing on the meandering character of Johnson Creek and creating a
-          sense of shelter beneath the site’s mature trees. Along an existing
-          creekside path, benches are positioned to overlook the water, offering
-          moments of solitude and opportunities to observe the birds and other
-          wildlife that inhabit this dynamic urban waterway.
+          sense of shelter beneath the site&apos;s mature trees. Along an
+          existing creekside path, benches are positioned to overlook the water,
+          offering moments of solitude and opportunities to observe the birds
+          and other wildlife that inhabit this dynamic urban waterway.
         </div>
         <div class="project-text">
           Native and regionally adapted plantings bring seasonal variation,
           texture, and habitat value to the landscape. Together, the gardens and
-          creekside spaces provide opportunities to connect with nature, fi nd
+          creekside spaces provide opportunities to connect with nature, find
           moments of calm, and experience the restorative qualities of the
           outdoors as part of a broader environment of care, dignity, and
           recovery.
@@ -162,66 +147,58 @@
       <div class="project-images">
         <!-- Image 2 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
             type="image/webp"
             srcset="
-              images/desktop/25002-Illustrative-Plan.webp 1x,
-              images/retina/25002-Illustrative-Plan.webp  2x
+              images/mobile/25002-Illustrative-Plan.webp   640w,
+              images/desktop/25002-Illustrative-Plan.webp 1920w,
+              images/retina/25002-Illustrative-Plan.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            type="image/webp"
-            srcset="
-              images/mobile/25002-Illustrative-Plan.webp 1x,
-              images/mobile/25002-Illustrative-Plan.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/25002-Illustrative-Plan.jpeg"
             alt="#"
             loading="lazy"
             class="object-bottom"
             srcset="
-              images/desktop/25002-Illustrative-Plan.jpeg 1x,
-              images/retina/25002-Illustrative-Plan.jpeg  2x
+              images/mobile/25002-Illustrative-Plan.jpeg   640w,
+              images/desktop/25002-Illustrative-Plan.jpeg 1920w,
+              images/retina/25002-Illustrative-Plan.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 3 -->
         <div class="relative">
           <picture>
+            <!-- WebP sources -->
             <source
-              media="(min-width:641px)"
               type="image/webp"
               srcset="
-                images/desktop/25002-Existing.webp 1x,
-                images/retina/25002-Existing.webp  2x
+                images/mobile/25002-Existing.webp   640w,
+                images/desktop/25002-Existing.webp 1920w,
+                images/retina/25002-Existing.webp  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <source
-              media="(max-width:640px)"
-              type="image/webp"
-              srcset="
-                images/mobile/25002-Existing.webp 1x,
-                images/mobile/25002-Existing.webp 2x
-              "
-            />
-
+            <!-- JPEG fallback & responsive srcset -->
             <img
               src="images/desktop/25002-Existing.jpeg"
               alt="#"
-              class="object-[50%_10%]"
               loading="lazy"
+              class="object-[50%_10%]"
               srcset="
-                images/desktop/25002-Existing.jpeg 1x,
-                images/retina/25002-Existing.jpeg  2x
+                images/mobile/25002-Existing.jpeg   640w,
+                images/desktop/25002-Existing.jpeg 1920w,
+                images/retina/25002-Existing.jpeg  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
 

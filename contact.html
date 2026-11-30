@@ -78,43 +78,28 @@
         <!-- Hero Image -->
         <figure class="hero-media">
           <picture>
-            <!-- WebP sources for desktop -->
+            <!-- WebP sources -->
             <source
               type="image/webp"
-              media="(min-width:1280px)"
               srcset="
+                images/mobile/Concordia-4.webp   640w,
                 images/desktop/Concordia-4.webp 1920w,
                 images/retina/Concordia-4.webp  3840w
               "
-            />
-            <!-- WebP sources for mobile -->
-            <source
-              type="image/webp"
-              media="(max-width:1279px)"
-              srcset="images/mobile/Concordia-4.webp 640w"
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <!-- JPEG fallbacks for desktop -->
-            <source
-              type="image/jpeg"
-              media="(min-width:1280px)"
-              srcset="
-                images/desktop/Concordia-4.jpeg 1920w,
-                images/retina/Concordia-4.jpeg  3840w
-              "
-            />
-            <!-- JPEG fallbacks for mobile -->
-            <source
-              type="image/jpeg"
-              media="(max-width:1279px)"
-              srcset="images/mobile/Concordia-4.jpeg 640w"
-            />
-
-            <!-- Fallback image -->
+            <!-- JPEG fallback & responsive srcset -->
             <img
               src="images/desktop/Concordia-4.jpeg"
               alt="Three wooden planks laid on gravel, symbolizing building and collaboration."
               class="absolute inset-0 w-full h-full object-cover object-bottom"
+              srcset="
+                images/mobile/Concordia-4.jpeg   640w,
+                images/desktop/Concordia-4.jpeg 1920w,
+                images/retina/Concordia-4.jpeg  3840w
+              "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
           <div class="fade-top-services"></div>

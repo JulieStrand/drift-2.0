@@ -77,43 +77,28 @@
         <!-- Hero Image -->
         <figure class="hero-media">
           <picture>
-            <!-- WebP sources for desktop -->
+            <!-- WebP sources -->
             <source
               type="image/webp"
-              media="(min-width:1280px)"
               srcset="
+                images/mobile/MI-Residence-7.webp   640w,
                 images/desktop/MI-Residence-7.webp 1920w,
                 images/retina/MI-Residence-7.webp  3840w
               "
-            />
-            <!-- WebP sources for mobile -->
-            <source
-              type="image/webp"
-              media="(max-width:1279px)"
-              srcset="images/mobile/MI-Residence-7.webp 640w"
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <!-- JPEG fallbacks for desktop -->
-            <source
-              type="image/jpeg"
-              media="(min-width:1280px)"
+            <!-- JPEG fallback & responsive srcset -->
+            <img
+              src="images/desktop/MI-Residence-7.jpeg"
+              alt="#"
+              class="scale-[1.40] origin-left translate-y-6"
               srcset="
+                images/mobile/MI-Residence-7.jpeg   640w,
                 images/desktop/MI-Residence-7.jpeg 1920w,
                 images/retina/MI-Residence-7.jpeg  3840w
               "
-            />
-            <!-- JPEG fallbacks for mobile -->
-            <source
-              type="image/jpeg"
-              media="(max-width:1279px)"
-              srcset="images/mobile/MI-Residence-7.jpeg 640w"
-            />
-
-            <!-- Fallback image -->
-            <img
-              src="images/desktop/MI-Residence-7.jpeg"
-              alt="Person sitting on a bench in a landscaped urban plaza with trees, grasses, and shrubs."
-              class="scale-[1.40] origin-left translate-y-6"
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
           <div class="fade-top-services"></div>
@@ -194,86 +179,58 @@
         <div class="grid grid-cols-2 gap-4 aspect-[24/10] !mb-4">
           <figure class="!m-0">
             <picture class="w-full h-full block overflow-hidden">
-              <!-- WebP sources for desktop -->
+              <!-- WebP sources -->
               <source
                 type="image/webp"
-                media="(min-width:1280px)"
                 srcset="
+                  images/mobile/25001-Illustrative-Plan.webp   640w,
                   images/desktop/25001-Illustrative-Plan.webp 1920w,
                   images/retina/25001-Illustrative-Plan.webp  3840w
                 "
-              />
-              <!-- WebP sources for mobile -->
-              <source
-                type="image/webp"
-                media="(max-width:1279px)"
-                srcset="images/mobile/25001-Illustrative-Plan.webp 640w"
+                sizes="(min-width: 1280px) 640px, 50vw"
               />
 
-              <!-- JPEG fallbacks for desktop -->
-              <source
-                type="image/jpeg"
-                media="(min-width:1280px)"
-                srcset="
-                  images/desktop/25001-Illustrative-Plan.jpeg 1920w,
-                  images/retina/25001-Illustrative-Plan.jpeg  3840w
-                "
-              />
-              <!-- JPEG fallbacks for mobile -->
-              <source
-                type="image/jpeg"
-                media="(max-width:1279px)"
-                srcset="images/mobile/25001-Illustrative-Plan.jpeg 640w"
-              />
-
-              <!-- Fallback image -->
+              <!-- JPEG fallback & responsive srcset -->
               <img
                 src="images/desktop/25001-Illustrative-Plan.jpeg"
                 alt="#"
-                class="!scale-[1.47] !object-[51%_77%] translate-x-2 -translate-y-2 w-full h-full object-cover"
+                loading="lazy"
+                srcset="
+                  images/mobile/25001-Illustrative-Plan.jpeg   640w,
+                  images/desktop/25001-Illustrative-Plan.jpeg 1920w,
+                  images/retina/25001-Illustrative-Plan.jpeg  3840w
+                "
+                sizes="(min-width: 1280px) 640px, 50vw"
+                class="!scale-[1.46] !object-[51%_77%] translate-x-[1.3%] -translate-y-[1.4%] w-full h-full object-cover"
               />
             </picture>
           </figure>
 
           <figure class="!m-0">
             <picture class="w-full h-full block overflow-hidden">
-              <!-- WebP sources for desktop -->
+              <!-- WebP sources -->
               <source
                 type="image/webp"
-                media="(min-width:1280px)"
                 srcset="
+                  images/mobile/25001-Section.webp   640w,
                   images/desktop/25001-Section.webp 1920w,
                   images/retina/25001-Section.webp  3840w
                 "
-              />
-              <!-- WebP sources for mobile -->
-              <source
-                type="image/webp"
-                media="(max-width:1279px)"
-                srcset="images/mobile/25001-Section.webp 640w"
+                sizes="(min-width: 1280px) 1280px, 100vw"
               />
 
-              <!-- JPEG fallbacks for desktop -->
-              <source
-                type="image/jpeg"
-                media="(min-width:1280px)"
-                srcset="
-                  images/desktop/25001-Section.jpeg 1920w,
-                  images/retina/25001-Section.jpeg  3840w
-                "
-              />
-              <!-- JPEG fallbacks for mobile -->
-              <source
-                type="image/jpeg"
-                media="(max-width:1279px)"
-                srcset="images/mobile/25001-Section.jpeg 640w"
-              />
-
-              <!-- Fallback image -->
+              <!-- JPEG fallback & responsive srcset -->
               <img
                 src="images/desktop/25001-Section.jpeg"
                 alt="#"
-                class="!scale-[2.85] translate-x-28 -translate-y-[4.95rem] w-full h-full object-cover"
+                loading="lazy"
+                class="!scale-[2.8] translate-x-[22%] -translate-y-[19%] w-full h-full object-cover"
+                srcset="
+                  images/mobile/25001-Section.jpeg   640w,
+                  images/desktop/25001-Section.jpeg 1920w,
+                  images/retina/25001-Section.jpeg  3840w
+                "
+                sizes="(min-width: 1280px) 1280px, 100vw"
               />
             </picture>
           </figure>
@@ -281,43 +238,29 @@
 
         <figure class="!m-0">
           <picture class="services-images overflow-hidden !mt-0 !pt-0">
-            <!-- WebP sources for desktop -->
+            <!-- WebP sources -->
             <source
               type="image/webp"
-              media="(min-width:1280px)"
               srcset="
+                images/mobile/25001-Back-Deck.webp   640w,
                 images/desktop/25001-Back-Deck.webp 1920w,
                 images/retina/25001-Back-Deck.webp  3840w
               "
-            />
-            <!-- WebP sources for mobile -->
-            <source
-              type="image/webp"
-              media="(max-width:1279px)"
-              srcset="images/mobile/25001-Back-Deck.webp 640w"
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <!-- JPEG fallbacks for desktop -->
-            <source
-              type="image/jpeg"
-              media="(min-width:1280px)"
+            <!-- JPEG fallback & responsive srcset -->
+            <img
+              src="images/desktop/25001-Back-Deck.jpeg"
+              alt="#"
+              loading="lazy"
+              class="object-top"
               srcset="
+                images/mobile/25001-Back-Deck.jpeg   640w,
                 images/desktop/25001-Back-Deck.jpeg 1920w,
                 images/retina/25001-Back-Deck.jpeg  3840w
               "
-            />
-            <!-- JPEG fallbacks for mobile -->
-            <source
-              type="image/jpeg"
-              media="(max-width:1279px)"
-              srcset="images/mobile/25001-Back-Deck.jpeg 640w"
-            />
-
-            <!-- Fallback image -->
-            <img
-              src="images/desktop/25001-Back-Deck.jpeg"
-              alt="Schematic drawing of the Michigan residence site plan"
-              class="object-top"
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
         </figure>
@@ -397,8 +340,8 @@
         <p class="project-text mt-3">
           The appropriate scope depends on the site, project complexity,
           jurisdiction, and desired level of involvement. DRIFT develops a
-          project-specifi c scope following an initial conversation and review
-          of available site information.
+          project-specific scope following an initial conversation and review of
+          available site information.
         </p>
         <p class="project-text mt-3">
           Projects may also require surveyors, arborists, architects, engineers,
@@ -408,7 +351,7 @@
         <p class="project-text mt-6 mb-8">
           <span class="font-medium">FEES</span><br />Fees are developed based on
           project scale, complexity, schedule and scope of services. Depending
-          on the project, services may be provided on a fi xed-fee, hourly or
+          on the project, services may be provided on a fixed-fee, hourly, or
           phased basis.
         </p>
       </div>

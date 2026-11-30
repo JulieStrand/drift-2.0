@@ -77,45 +77,31 @@
         <!-- Hero Image -->
         <figure class="hero-media">
           <picture>
-            <!-- WebP sources for desktop -->
+            <!-- WebP sources -->
             <source
               type="image/webp"
-              media="(min-width:1280px)"
               srcset="
+                images/mobile/AboutImage.webp   640w,
                 images/desktop/AboutImage.webp 1920w,
                 images/retina/AboutImage.webp  3840w
               "
-            />
-            <!-- WebP sources for mobile -->
-            <source
-              type="image/webp"
-              media="(max-width:1279px)"
-              srcset="images/mobile/AboutImage.webp 640w"
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <!-- JPEG fallbacks for desktop -->
-            <source
-              type="image/jpeg"
-              media="(min-width:1280px)"
-              srcset="
-                images/desktop/AboutImage.jpeg 1920w,
-                images/retina/AboutImage.jpeg  3840w
-              "
-            />
-            <!-- JPEG fallbacks for mobile -->
-            <source
-              type="image/jpeg"
-              media="(max-width:1279px)"
-              srcset="images/mobile/AboutImage.jpeg 640w"
-            />
-
-            <!-- Fallback image -->
+            <!-- JPEG fallback & responsive srcset -->
             <img
               src="images/desktop/AboutImage.jpeg"
               alt="#"
               class="object-[50%_30%]"
+              srcset="
+                images/mobile/AboutImage.jpeg   640w,
+                images/desktop/AboutImage.jpeg 1920w,
+                images/retina/AboutImage.jpeg  3840w
+              "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
+          <div class="fade-top-services"></div>
           <h1 class="image-heading">
             Small practice.<br />Expansive thinking.
           </h1>
@@ -195,7 +181,7 @@
             <!-- Right Column: Text -->
             <div class="w-full md:w-[66%] space-y-4 project-text mr-12">
               <p>
-                Founded in 2025 by Tim Strand, PLA, ASLA, DRIFT daws on more
+                Founded in 2025 by Tim Strand, PLA, ASLA, DRIFT draws on more
                 than two decades of professional experience and a commitment to
                 thoughtful, engaging landscape design. As an independent
                 practice, DRIFT offers a collaborative, hands-on approach, with

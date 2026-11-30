@@ -77,43 +77,28 @@
       <!-- Hero Image -->
       <figure class="hero-media">
         <picture>
-          <!-- WebP sources for desktop -->
+          <!-- WebP sources -->
           <source
             type="image/webp"
-            media="(min-width:1280px)"
             srcset="
+              images/mobile/25001-Courtyard.webp   640w,
               images/desktop/25001-Courtyard.webp 1920w,
               images/retina/25001-Courtyard.webp  3840w
             "
-          />
-          <!-- WebP sources for mobile -->
-          <source
-            type="image/webp"
-            media="(max-width:1279px)"
-            srcset="images/mobile/25001-Courtyard.webp 640w"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- JPEG fallbacks for desktop -->
-          <source
-            type="image/jpeg"
-            media="(min-width:1280px)"
+          <!-- JPEG fallback & responsive srcset -->
+          <img
+            src="images/desktop/25001-Courtyard.jpeg"
+            alt="#"
+            class="absolute inset-0 w-full h-full object-cover object-[50%_49%] xl:object-[50%_49%]"
             srcset="
+              images/mobile/25001-Courtyard.jpeg   640w,
               images/desktop/25001-Courtyard.jpeg 1920w,
               images/retina/25001-Courtyard.jpeg  3840w
             "
-          />
-          <!-- JPEG fallbacks for mobile -->
-          <source
-            type="image/jpeg"
-            media="(max-width:1279px)"
-            srcset="images/mobile/25001-Courtyard.jpeg 640w"
-          />
-
-          <!-- Fallback image -->
-          <img
-            src="images/mobile/25001-Courtyard.jpeg"
-            alt="#"
-            class="absolute inset-0 w-full h-full object-cover object-[50%_49%] xl:object-[50%_49%]"
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
       </figure>
@@ -159,125 +144,114 @@
       <div class="project-images">
         <!-- Image 2 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/25001-Veggie-Garden.webp 1x,
-              images/retina/25001-Veggie-Garden.webp  2x
+              images/mobile/25001-Veggie-Garden.webp   640w,
+              images/desktop/25001-Veggie-Garden.webp 1920w,
+              images/retina/25001-Veggie-Garden.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/25001-Veggie-Garden.webp 1x,
-              images/mobile/25001-Veggie-Garden.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/25001-Veggie-Garden.jpeg"
             alt="View of the terraced veggie garden with plantings and retainer wall at the base"
-            class="object-[50%_60%]"
             loading="lazy"
+            class="object-[50%_60%]"
             srcset="
-              images/desktop/25001-Veggie-Garden.jpeg 1x,
-              images/retina/25001-Veggie-Garden.jpeg  2x
+              images/mobile/25001-Veggie-Garden.jpeg   640w,
+              images/desktop/25001-Veggie-Garden.jpeg 1920w,
+              images/retina/25001-Veggie-Garden.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 3 -->
         <picture>
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/25001-Back-Deck.webp 1x,
-              images/retina/25001-Back-Deck.webp  2x
+              images/mobile/25001-Back-Deck.webp   640w,
+              images/desktop/25001-Back-Deck.webp 1920w,
+              images/retina/25001-Back-Deck.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/25001-Back-Deck.webp 1x,
-              images/mobile/25001-Back-Deck.webp 2x
-            "
-          />
-
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/25001-Back-Deck.jpeg"
             alt="Back deck and fire put overlooking the West Hills"
-            class="scale-[1.02] object-[50%_65%]"
             loading="lazy"
+            class="scale-[1.02] object-[50%_65%]"
             srcset="
-              images/desktop/25001-Back-Deck.jpeg 1x,
-              images/retina/25001-Back-Deck.jpeg  2x
+              images/mobile/25001-Back-Deck.jpeg   640w,
+              images/desktop/25001-Back-Deck.jpeg 1920w,
+              images/retina/25001-Back-Deck.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 4 -->
         <picture>
-          <!-- desktop crop: 1× for regular DPR, 2× for Retina -->
+          <!-- WebP sources -->
           <source
-            media="(min-width:641px)"
+            type="image/webp"
             srcset="
-              images/desktop/25001-Illustrative-Plan.webp 1x,
-              images/retina/25001-Illustrative-Plan.webp  2x
+              images/mobile/25001-Illustrative-Plan.webp   640w,
+              images/desktop/25001-Illustrative-Plan.webp 1920w,
+              images/retina/25001-Illustrative-Plan.webp  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
 
-          <!-- mobile crop: same density swap -->
-          <source
-            media="(max-width:640px)"
-            srcset="
-              images/mobile/25001-Illustrative-Plan.webp 1x,
-              images/mobile/25001-Illustrative-Plan.webp 2x
-            "
-          />
-
-          <!-- ultimate fallback -->
+          <!-- JPEG fallback & responsive srcset -->
           <img
             src="images/desktop/25001-Illustrative-Plan.jpeg"
             alt="#"
             loading="lazy"
             class="scale-110"
             srcset="
-              images/desktop/25001-Illustrative-Plan.jpeg 1x,
-              images/retina/25001-Illustrative-Plan.jpeg  2x
+              images/mobile/25001-Illustrative-Plan.jpeg   640w,
+              images/desktop/25001-Illustrative-Plan.jpeg 1920w,
+              images/retina/25001-Illustrative-Plan.jpeg  3840w
             "
+            sizes="(min-width: 1280px) 1280px, 100vw"
           />
         </picture>
 
         <!-- Image 5 -->
         <div class="relative">
           <picture>
+            <!-- WebP sources -->
             <source
-              media="(min-width:641px)"
+              type="image/webp"
               srcset="
-                images/desktop/25001-Existing.webp 1x,
-                images/retina/25001-Existing.webp  2x
+                images/mobile/25001-Existing.webp   640w,
+                images/desktop/25001-Existing.webp 1920w,
+                images/retina/25001-Existing.webp  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
-            <source
-              media="(max-width:640px)"
-              srcset="
-                images/mobile/25001-Existing.webp 1x,
-                images/mobile/25001-Existing.webp 2x
-              "
-            />
-
+            <!-- JPEG fallback & responsive srcset -->
             <img
               src="images/desktop/25001-Existing.jpeg"
               alt="Current backyard with table and toys"
-              class="!object-[50%_63%]"
               loading="lazy"
+              class="!object-[50%_63%]"
               srcset="
-                images/desktop/25001-Existing.jpeg 1x,
-                images/retina/25001-Existing.jpeg  2x
+                images/mobile/25001-Existing.jpeg   640w,
+                images/desktop/25001-Existing.jpeg 1920w,
+                images/retina/25001-Existing.jpeg  3840w
               "
+              sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
           <span class="absolute left-3 z-20 project-title text-white"
