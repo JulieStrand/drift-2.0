@@ -336,33 +336,34 @@
 
     <!-- Mobile menu toggle -->
     <script src="scripts/mobile-nav.js" defer></script>
+
+    <!-- PhotoSwipe Lightbox script -->
+    <script type="module">
+      import PhotoSwipeLightbox from "./scripts/photoswipe-lightbox.esm.js";
+
+      const isMobile = Math.min(window.innerWidth, window.innerHeight) <= 767;
+
+      if (isMobile) {
+        const lightbox = new PhotoSwipeLightbox({
+          gallery: "#image-feature",
+          children: "a",
+          pswpModule: () => import("./scripts/photoswipe.esm.js"),
+          paddingFn: (viewportSize) => {
+            const isPortrait = viewportSize.y > viewportSize.x;
+            return {
+              top: isPortrait ? 60 : 0,
+              bottom: isPortrait ? 250 : 0,
+              left: 0,
+              right: 0,
+            };
+          },
+        });
+        lightbox.init();
+      } else {
+        document.querySelectorAll("#image-feature a").forEach((link) => {
+          link.addEventListener("click", (e) => e.preventDefault());
+        });
+      }
+    </script>
   </body>
 </html>
-
-<script type="module">
-  import PhotoSwipeLightbox from "./scripts/photoswipe-lightbox.esm.js";
-
-  const isMobile = Math.min(window.innerWidth, window.innerHeight) <= 767;
-
-  if (isMobile) {
-    const lightbox = new PhotoSwipeLightbox({
-      gallery: "#image-feature",
-      children: "a",
-      pswpModule: () => import("./scripts/photoswipe.esm.js"),
-      paddingFn: (viewportSize) => {
-        const isPortrait = viewportSize.y > viewportSize.x;
-        return {
-          top: isPortrait ? 60 : 0,
-          bottom: isPortrait ? 250 : 0,
-          left: 0,
-          right: 0,
-        };
-      },
-    });
-    lightbox.init();
-  } else {
-    document.querySelectorAll("#image-feature a").forEach((link) => {
-      link.addEventListener("click", (e) => e.preventDefault());
-    });
-  }
-</script>

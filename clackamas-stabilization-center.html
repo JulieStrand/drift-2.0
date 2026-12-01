@@ -73,34 +73,41 @@
     </header>
 
     <!-- Content Container -->
-    <main class="project-container">
+    <main class="project-container" id="image-feature">
       <!-- Hero Image -->
       <figure class="hero-media">
-        <picture>
-          <!-- WebP sources -->
-          <source
-            type="image/webp"
-            srcset="
-              images/mobile/25002-Patio.webp   640w,
-              images/desktop/25002-Patio.webp 1920w,
-              images/retina/25002-Patio.webp  3840w
-            "
-            sizes="(min-width: 1280px) 1280px, 100vw"
-          />
+        <a
+          href="images/retina/25002-Patio.webp"
+          data-pswp-width="3840"
+          data-pswp-height="2962"
+          class="md:cursor-default"
+        >
+          <picture>
+            <!-- WebP sources -->
+            <source
+              type="image/webp"
+              srcset="
+                images/mobile/25002-Patio.webp   640w,
+                images/desktop/25002-Patio.webp 1920w,
+                images/retina/25002-Patio.webp  3840w
+              "
+              sizes="(min-width: 1280px) 1280px, 100vw"
+            />
 
-          <!-- JPEG fallback & responsive srcset -->
-          <img
-            src="images/desktop/25002-Patio.jpeg"
-            alt="#"
-            class="absolute inset-0 w-full h-full scale-[1.08] object-cover object-top translate-x-7"
-            srcset="
-              images/mobile/25002-Patio.jpeg   640w,
-              images/desktop/25002-Patio.jpeg 1920w,
-              images/retina/25002-Patio.jpeg  3840w
-            "
-            sizes="(min-width: 1280px) 1280px, 100vw"
-          />
-        </picture>
+            <!-- JPEG fallback & responsive srcset -->
+            <img
+              src="images/desktop/25002-Patio.jpeg"
+              alt="#"
+              class="absolute inset-0 w-full h-full scale-[1.08] object-cover object-top translate-x-7"
+              srcset="
+                images/mobile/25002-Patio.jpeg   640w,
+                images/desktop/25002-Patio.jpeg 1920w,
+                images/retina/25002-Patio.jpeg  3840w
+              "
+              sizes="(min-width: 1280px) 1280px, 100vw"
+            />
+          </picture>
+        </a>
       </figure>
 
       <!-- Caption -->
@@ -146,61 +153,75 @@
       <!-- Image container -->
       <div class="project-images">
         <!-- Image 2 -->
-        <picture>
-          <!-- WebP sources -->
-          <source
-            type="image/webp"
-            srcset="
-              images/mobile/25002-Illustrative-Plan.webp   640w,
-              images/desktop/25002-Illustrative-Plan.webp 1920w,
-              images/retina/25002-Illustrative-Plan.webp  3840w
-            "
-            sizes="(min-width: 1280px) 1280px, 100vw"
-          />
-
-          <!-- JPEG fallback & responsive srcset -->
-          <img
-            src="images/desktop/25002-Illustrative-Plan.jpeg"
-            alt="#"
-            loading="lazy"
-            class="object-bottom"
-            srcset="
-              images/mobile/25002-Illustrative-Plan.jpeg   640w,
-              images/desktop/25002-Illustrative-Plan.jpeg 1920w,
-              images/retina/25002-Illustrative-Plan.jpeg  3840w
-            "
-            sizes="(min-width: 1280px) 1280px, 100vw"
-          />
-        </picture>
-
-        <!-- Image 3 -->
-        <div class="relative">
+        <a
+          href="images/retina/25002-Illustrative-Plan.webp"
+          data-pswp-width="3840"
+          data-pswp-height="2580"
+          class="md:cursor-default"
+        >
           <picture>
             <!-- WebP sources -->
             <source
               type="image/webp"
               srcset="
-                images/mobile/25002-Existing.webp   640w,
-                images/desktop/25002-Existing.webp 1920w,
-                images/retina/25002-Existing.webp  3840w
+                images/mobile/25002-Illustrative-Plan.webp   640w,
+                images/desktop/25002-Illustrative-Plan.webp 1920w,
+                images/retina/25002-Illustrative-Plan.webp  3840w
               "
               sizes="(min-width: 1280px) 1280px, 100vw"
             />
 
             <!-- JPEG fallback & responsive srcset -->
             <img
-              src="images/desktop/25002-Existing.jpeg"
+              src="images/desktop/25002-Illustrative-Plan.jpeg"
               alt="#"
               loading="lazy"
-              class="object-[50%_10%]"
+              class="object-bottom"
               srcset="
-                images/mobile/25002-Existing.jpeg   640w,
-                images/desktop/25002-Existing.jpeg 1920w,
-                images/retina/25002-Existing.jpeg  3840w
+                images/mobile/25002-Illustrative-Plan.jpeg   640w,
+                images/desktop/25002-Illustrative-Plan.jpeg 1920w,
+                images/retina/25002-Illustrative-Plan.jpeg  3840w
               "
               sizes="(min-width: 1280px) 1280px, 100vw"
             />
           </picture>
+        </a>
+
+        <!-- Image 3 -->
+        <div class="relative">
+          <a
+            href="images/retina/25002-Existing.webp"
+            data-pswp-width="3840"
+            data-pswp-height="2800"
+            class="md:cursor-default"
+          >
+            <picture>
+              <!-- WebP sources -->
+              <source
+                type="image/webp"
+                srcset="
+                  images/mobile/25002-Existing.webp   640w,
+                  images/desktop/25002-Existing.webp 1920w,
+                  images/retina/25002-Existing.webp  3840w
+                "
+                sizes="(min-width: 1280px) 1280px, 100vw"
+              />
+
+              <!-- JPEG fallback & responsive srcset -->
+              <img
+                src="images/desktop/25002-Existing.jpeg"
+                alt="#"
+                loading="lazy"
+                class="object-[50%_10%]"
+                srcset="
+                  images/mobile/25002-Existing.jpeg   640w,
+                  images/desktop/25002-Existing.jpeg 1920w,
+                  images/retina/25002-Existing.jpeg  3840w
+                "
+                sizes="(min-width: 1280px) 1280px, 100vw"
+              />
+            </picture>
+          </a>
 
           <span class="absolute left-3 z-20 project-title text-white"
             >Existing</span
@@ -218,5 +239,34 @@
 
     <!-- Mobile menu toggle -->
     <script src="scripts/mobile-nav.js" defer></script>
+
+    <!-- PhotoSwipe Lightbox script -->
+    <script type="module">
+      import PhotoSwipeLightbox from "./scripts/photoswipe-lightbox.esm.js";
+
+      const isMobile = Math.min(window.innerWidth, window.innerHeight) <= 767;
+
+      if (isMobile) {
+        const lightbox = new PhotoSwipeLightbox({
+          gallery: "#image-feature",
+          children: "a",
+          pswpModule: () => import("./scripts/photoswipe.esm.js"),
+          paddingFn: (viewportSize) => {
+            const isPortrait = viewportSize.y > viewportSize.x;
+            return {
+              top: isPortrait ? 60 : 0,
+              bottom: isPortrait ? 250 : 0,
+              left: 0,
+              right: 0,
+            };
+          },
+        });
+        lightbox.init();
+      } else {
+        document.querySelectorAll("#image-feature a").forEach((link) => {
+          link.addEventListener("click", (e) => e.preventDefault());
+        });
+      }
+    </script>
   </body>
 </html>

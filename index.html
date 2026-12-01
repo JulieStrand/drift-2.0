@@ -350,6 +350,7 @@
       Portland, OR | 503.928.3702 | tim@drift-la.com
     </footer>
 
+    <!-- Slideshow script -->
     <script>
       const images = document.querySelectorAll(".slideshow picture");
       const links = document.querySelectorAll(".project-link");
@@ -365,15 +366,6 @@
         slideshowEl.style.minHeight = "100dvh"; // fallback to 100vh if you prefer
       }
 
-      // Pan classes used by desktop fade show
-      // const desktopPans = [
-      //   "pan-dr",
-      //   "pan-dl",
-      //   "pan-ur",
-      //   "pan-ul",
-      //   "pan-lr",
-      //   "pan-rl",
-      // ];
       const desktopPans =
         window.innerWidth < 768
           ? ["pan-lr", "pan-rl"]
@@ -421,9 +413,6 @@
           credits[twoStepsBack]?.classList.add("hide");
         }
         // --- END OF NEW CODE ---
-
-        // --- Define what happens when the animation ends ---
-        // Using { once: true } so the listener automatically removes itself after firing
 
         // --- Define what happens when the animation ends ---
         // Using { once: true } so the listener automatically removes itself after firing

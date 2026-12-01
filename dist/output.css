@@ -2718,6 +2718,36 @@ html,
      object-position: top;
 }
 
+.object-\[40\%_80\%\]{
+  -o-object-position: 40% 80%;
+     object-position: 40% 80%;
+}
+
+.object-\[30\%_80\%\]{
+  -o-object-position: 30% 80%;
+     object-position: 30% 80%;
+}
+
+.\!object-\[30\%_80\%\]{
+  -o-object-position: 30% 80% !important;
+     object-position: 30% 80% !important;
+}
+
+.\!object-\[50\%_80\%\]{
+  -o-object-position: 50% 80% !important;
+     object-position: 50% 80% !important;
+}
+
+.\!object-\[20\%_80\%\]{
+  -o-object-position: 20% 80% !important;
+     object-position: 20% 80% !important;
+}
+
+.object-left{
+  -o-object-position: left;
+     object-position: left;
+}
+
 .p-2{
   padding: 0.5rem;
 }
