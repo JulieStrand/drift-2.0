@@ -1,0 +1,8 @@
+.git
+node_modules
+scripts
+styles
+package.json
+package-lock.json
+postcss.config.js
+tailwind.config.js
