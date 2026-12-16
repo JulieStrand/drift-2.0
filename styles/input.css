@@ -239,7 +239,7 @@
 
   /* PROJECT PAGES classes */
   .project-container {
-    @apply pt-28 landscape:pt-12 md:pt-[108px] md:landscape:pt-[108px] pb-4 sm:pb-[0.25in] md:pb-16 px-6 
+    @apply pt-28 landscape:pt-12 md:pt-[calc(38px+3.55vw)] md:landscape:pt-[calc(38px+3.55vw)] pb-4 sm:pb-[0.25in] md:pb-16 px-6 
     sm:px-[0.375in] w-full md:pr-12 md:pl-[33.333%];
   }
   .project-hero {
